@@ -978,7 +978,7 @@ function App() {
                 <div className="aspect-[4/5] overflow-hidden rounded-[4px] bg-zinc-100">
                   <img
                     src={SITE_CONFIG.heroImageUrl}
-                    alt="Portrait placeholder for Luthfi Indrawan"
+                    alt="Luthfi Indrawan"
                     className="h-full w-full object-cover grayscale-[20%] transition-all duration-500 hover:grayscale-0"
                   />
                 </div>
