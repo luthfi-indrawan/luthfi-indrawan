@@ -4,13 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#FAFAFA" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="96x96"
-      href="https://kelarinconsulting.web.id"
-    />
-    <link rel="apple-touch-icon" href="https://kelarinconsulting.web.id" />
+
+    <!-- Favicon (pastikan /logo-luthfi.png ada di folder public/ & minimal 48x48px, idealnya persegi) -->
+    <link rel="icon" type="image/png" sizes="48x48" href="/logo-luthfi.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/logo-luthfi.png" />
+    <link rel="shortcut icon" href="/logo-luthfi.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/logo-luthfi.png" />
 
     <!-- Verifikasi Google Search Console -->
     <meta
@@ -37,7 +36,10 @@
       property="og:url"
       content="https://luthfi.kelarinconsulting.web.id/"
     />
-    <meta property="og:image" content="https://kelarinconsulting.web.id" />
+    <meta
+      property="og:image"
+      content="https://luthfi.kelarinconsulting.web.id/logo-luthfi.png"
+    />
 
     <!-- Structured Data JSON-LD -->
     <script type="application/ld+json">
@@ -45,13 +47,16 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Luthfi Indrawan",
-        "url": "https://luthfi.kelarinconsulting.web.id/",
+        "url": "https://luthfi.kelarinconsulting.web.id",
         "jobTitle": "Software Engineer",
         "alumniOf": {
           "@type": "CollegeOrUniversity",
           "name": "BINUS University"
         },
-        "sameAs": ["https://github.com", "https://linkedin.com"]
+        "sameAs": [
+          "https://github.com/luthfi-indrawan",
+          "https://www.linkedin.com/in/luthfi-indrawan"
+        ]
       }
     </script>
   </head>
