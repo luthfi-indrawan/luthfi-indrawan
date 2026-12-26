@@ -28,6 +28,7 @@ Computer Science student at **BINUS University** & **Backend Engineer** focused 
 ---
 
 #### Leadership & Organizations
+
 - **Software Engineer League (SEL)** — Head of Committee
 - **Algorythm Of Creative (AOC)** — Administrative & Event Coordinator
 
